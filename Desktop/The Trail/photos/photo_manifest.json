@@ -1,0 +1,1002 @@
+[
+  {
+    "filename": "IMG_7960.JPG",
+    "city": "chandigarh",
+    "latitude": 30.729205555555556,
+    "longitude": 76.77450555555555,
+    "timestamp": "2025:12:24 12:42:21",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7974.JPG",
+    "city": "kasauli",
+    "latitude": 30.898880555555554,
+    "longitude": 77.0056,
+    "timestamp": "2025:12:24 14:52:51",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8138.JPG",
+    "city": "chandigarh",
+    "latitude": 30.699808333333333,
+    "longitude": 76.8211361111111,
+    "timestamp": "2025:12:26 15:48:49",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8104.JPG",
+    "city": "chandigarh",
+    "latitude": 30.709775,
+    "longitude": 76.84047777777778,
+    "timestamp": "2025:12:25 15:18:09",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_2789.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2025:12:24 16:35:07",
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8105.JPG",
+    "city": "chandigarh",
+    "latitude": 30.70937222222222,
+    "longitude": 76.8396861111111,
+    "timestamp": null,
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8111.JPG",
+    "city": "chandigarh",
+    "latitude": 30.73361388888889,
+    "longitude": 76.79766388888889,
+    "timestamp": null,
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8139.JPG",
+    "city": "chandigarh",
+    "latitude": 30.699808333333333,
+    "longitude": 76.8211361111111,
+    "timestamp": "2025:12:26 15:48:49",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7961.JPG",
+    "city": "chandigarh",
+    "latitude": 30.72922222222222,
+    "longitude": 76.77452222222222,
+    "timestamp": "2025:12:24 12:42:31",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7988.JPG",
+    "city": "kasauli",
+    "latitude": 30.901980555555554,
+    "longitude": 76.96617777777779,
+    "timestamp": "2025:12:24 16:02:33",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8107.JPG",
+    "city": "chandigarh",
+    "latitude": 30.712163888888888,
+    "longitude": 76.82186388888888,
+    "timestamp": null,
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8106.JPG",
+    "city": "chandigarh",
+    "latitude": 30.708216666666665,
+    "longitude": 76.8378861111111,
+    "timestamp": null,
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7989.JPG",
+    "city": "kasauli",
+    "latitude": 30.901980555555554,
+    "longitude": 76.96617777777779,
+    "timestamp": "2025:12:24 16:02:34",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0002.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_7962.JPG",
+    "city": "chandigarh",
+    "latitude": 30.72922222222222,
+    "longitude": 76.77452777777778,
+    "timestamp": "2025:12:24 12:42:32",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7972.JPG",
+    "city": "kasauli",
+    "latitude": 30.898680555555554,
+    "longitude": 77.00543333333333,
+    "timestamp": "2025:12:24 14:30:10",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7999.JPG",
+    "city": "kasauli",
+    "latitude": 30.901819444444442,
+    "longitude": 76.96535555555556,
+    "timestamp": "2025:12:24 16:08:19",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8102.JPG",
+    "city": "chandigarh",
+    "latitude": 30.710166666666666,
+    "longitude": 76.84120833333333,
+    "timestamp": "2025:12:25 15:18:03",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8089.JPG",
+    "city": "kasauli",
+    "latitude": 30.895925,
+    "longitude": 76.99807777777778,
+    "timestamp": "2025:12:25 13:32:35",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8088.JPG",
+    "city": "kasauli",
+    "latitude": 30.895913888888888,
+    "longitude": 76.9980861111111,
+    "timestamp": "2025:12:25 13:32:34",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8103.JPG",
+    "city": "chandigarh",
+    "latitude": 30.710083333333333,
+    "longitude": 76.84109444444444,
+    "timestamp": "2025:12:25 15:18:04",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7998.JPG",
+    "city": "kasauli",
+    "latitude": 30.901819444444442,
+    "longitude": 76.96535555555556,
+    "timestamp": "2025:12:24 16:08:17",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7973.JPG",
+    "city": "kasauli",
+    "latitude": 30.898880555555554,
+    "longitude": 77.0056,
+    "timestamp": "2025:12:24 14:52:48",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7959.JPG",
+    "city": "chandigarh",
+    "latitude": 30.729149999999997,
+    "longitude": 76.77438333333333,
+    "timestamp": "2025:12:24 12:39:31",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7971.JPG",
+    "city": "kasauli",
+    "latitude": 30.898680555555554,
+    "longitude": 77.00543333333333,
+    "timestamp": "2025:12:24 14:30:08",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8049.JPG",
+    "city": "kasauli",
+    "latitude": 30.901061111111108,
+    "longitude": 76.96608888888889,
+    "timestamp": null,
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8048.JPG",
+    "city": "kasauli",
+    "latitude": 30.901805555555555,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:13:05",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8167.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2025:12:24 18:08:08",
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8007.JPG",
+    "city": "kasauli",
+    "latitude": 30.901677777777778,
+    "longitude": 76.9653388888889,
+    "timestamp": "2025:12:24 16:09:26",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8013.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:11",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8012.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:08",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8006.JPG",
+    "city": "kasauli",
+    "latitude": 30.90168333333333,
+    "longitude": 76.96534722222222,
+    "timestamp": "2025:12:24 16:09:25",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8166.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2025:12:24 18:08:14",
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8038.JPG",
+    "city": "kasauli",
+    "latitude": 30.901791666666664,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:12:37",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8010.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:06",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8004.JPG",
+    "city": "kasauli",
+    "latitude": 30.901677777777778,
+    "longitude": 76.96535555555556,
+    "timestamp": "2025:12:24 16:08:51",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0128.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8005.JPG",
+    "city": "kasauli",
+    "latitude": 30.901669444444444,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:09:15",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8011.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:07",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8039.JPG",
+    "city": "kasauli",
+    "latitude": 30.901791666666664,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:12:39",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8165.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2025:12:24 15:34:53",
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8015.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:13",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8001.JPG",
+    "city": "kasauli",
+    "latitude": 30.901674999999997,
+    "longitude": 76.96536388888889,
+    "timestamp": "2025:12:24 16:08:45",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8029.JPG",
+    "city": "kasauli",
+    "latitude": 30.901794444444445,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:11:30",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0111.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_0105.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_0104.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8028.JPG",
+    "city": "kasauli",
+    "latitude": 30.901794444444445,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:11:29",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8014.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:12",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8002.JPG",
+    "city": "kasauli",
+    "latitude": 30.901674999999997,
+    "longitude": 76.96536388888889,
+    "timestamp": "2025:12:24 16:08:46",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8016.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:14",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8017.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:15",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8003.JPG",
+    "city": "kasauli",
+    "latitude": 30.901677777777778,
+    "longitude": 76.96535555555556,
+    "timestamp": "2025:12:24 16:08:51",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8026.JPG",
+    "city": "kasauli",
+    "latitude": 30.90179722222222,
+    "longitude": 76.9654,
+    "timestamp": "2025:12:24 16:11:28",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8032.JPG",
+    "city": "kasauli",
+    "latitude": 30.90181388888889,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:11:38",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0122.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8033.JPG",
+    "city": "kasauli",
+    "latitude": 30.90181388888889,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:11:38",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8027.JPG",
+    "city": "kasauli",
+    "latitude": 30.901794444444445,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:11:28",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8019.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:16",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8031.JPG",
+    "city": "kasauli",
+    "latitude": 30.901788888888888,
+    "longitude": 76.96539444444444,
+    "timestamp": "2025:12:24 16:11:34",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8025.JPG",
+    "city": "kasauli",
+    "latitude": 30.90179722222222,
+    "longitude": 76.9654,
+    "timestamp": "2025:12:24 16:11:27",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0134.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8024.JPG",
+    "city": "kasauli",
+    "latitude": 30.90179722222222,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:27",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8030.JPG",
+    "city": "kasauli",
+    "latitude": 30.901802777777775,
+    "longitude": 76.96537777777777,
+    "timestamp": "2025:12:24 16:11:32",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8018.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:15",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7924.JPG",
+    "city": "chandigarh",
+    "latitude": 30.730938888888886,
+    "longitude": 76.77578611111112,
+    "timestamp": null,
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0093.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8140.JPG",
+    "city": "chandigarh",
+    "latitude": 30.69981111111111,
+    "longitude": 76.82115833333333,
+    "timestamp": "2025:12:26 15:49:13",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8168.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2025:12:24 15:41:41",
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8034.JPG",
+    "city": "kasauli",
+    "latitude": 30.901794444444445,
+    "longitude": 76.96539444444444,
+    "timestamp": "2025:12:24 16:11:39",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8020.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:17",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8008.JPG",
+    "city": "kasauli",
+    "latitude": 30.90167222222222,
+    "longitude": 76.9653388888889,
+    "timestamp": "2025:12:24 16:09:51",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8009.JPG",
+    "city": "kasauli",
+    "latitude": 30.90181111111111,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:06",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8021.JPG",
+    "city": "kasauli",
+    "latitude": 30.901802777777775,
+    "longitude": 76.96537777777777,
+    "timestamp": "2025:12:24 16:11:21",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8035.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96537777777777,
+    "timestamp": "2025:12:24 16:11:40",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8141.JPG",
+    "city": "chandigarh",
+    "latitude": 30.69990277777778,
+    "longitude": 76.82115833333333,
+    "timestamp": "2025:12:26 15:50:13",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7925.JPG",
+    "city": "chandigarh",
+    "latitude": 30.732263888888887,
+    "longitude": 76.77795277777777,
+    "timestamp": "2025:12:23 14:14:29",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7927.JPG",
+    "city": "chandigarh",
+    "latitude": 30.731169444444443,
+    "longitude": 76.77621388888889,
+    "timestamp": "2025:12:23 14:14:50",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8143.JPG",
+    "city": "chandigarh",
+    "latitude": 30.699872222222222,
+    "longitude": 76.82121388888889,
+    "timestamp": "2025:12:26 16:00:17",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8023.JPG",
+    "city": "kasauli",
+    "latitude": 30.90179722222222,
+    "longitude": 76.96536944444445,
+    "timestamp": "2025:12:24 16:11:26",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8037.JPG",
+    "city": "kasauli",
+    "latitude": 30.90181111111111,
+    "longitude": 76.96537777777777,
+    "timestamp": "2025:12:24 16:11:43",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0132.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8036.JPG",
+    "city": "kasauli",
+    "latitude": 30.90180833333333,
+    "longitude": 76.96537777777777,
+    "timestamp": "2025:12:24 16:11:41",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8022.JPG",
+    "city": "kasauli",
+    "latitude": 30.90179722222222,
+    "longitude": 76.96537777777777,
+    "timestamp": "2025:12:24 16:11:23",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8142.JPG",
+    "city": "chandigarh",
+    "latitude": 30.69985,
+    "longitude": 76.82116666666666,
+    "timestamp": "2025:12:26 16:00:17",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7926.JPG",
+    "city": "chandigarh",
+    "latitude": 30.731849999999998,
+    "longitude": 76.77732222222222,
+    "timestamp": "2025:12:23 14:14:40",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8086.JPG",
+    "city": "kasauli",
+    "latitude": 30.895930555555555,
+    "longitude": 76.99803055555556,
+    "timestamp": "2025:12:25 13:27:57",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8092.JPG",
+    "city": "kasauli",
+    "latitude": 30.895966666666666,
+    "longitude": 76.99801666666667,
+    "timestamp": "2025:12:25 13:32:53",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8079.JPG",
+    "city": "kasauli",
+    "latitude": 30.901902777777778,
+    "longitude": 76.96624722222222,
+    "timestamp": "2025:12:25 10:17:20",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8045.JPG",
+    "city": "kasauli",
+    "latitude": 30.901794444444445,
+    "longitude": 76.96537777777777,
+    "timestamp": "2025:12:24 16:12:53",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0141.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_0155.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8044.JPG",
+    "city": "kasauli",
+    "latitude": 30.901794444444445,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:12:50",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8078.JPG",
+    "city": "kasauli",
+    "latitude": 30.901933333333332,
+    "longitude": 76.96629444444444,
+    "timestamp": "2025:12:25 10:17:16",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8093.JPG",
+    "city": "kasauli",
+    "latitude": 30.895966666666666,
+    "longitude": 76.99801666666667,
+    "timestamp": "2025:12:25 13:32:54",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8087.JPG",
+    "city": "kasauli",
+    "latitude": 30.8959,
+    "longitude": 76.99806111111111,
+    "timestamp": "2025:12:25 13:32:30",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0008.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_0020.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8091.JPG",
+    "city": "kasauli",
+    "latitude": 30.895966666666666,
+    "longitude": 76.99801666666667,
+    "timestamp": "2025:12:25 13:32:52",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8046.JPG",
+    "city": "kasauli",
+    "latitude": 30.90179722222222,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:13:01",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8047.JPG",
+    "city": "kasauli",
+    "latitude": 30.901816666666665,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:13:03",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8090.JPG",
+    "city": "kasauli",
+    "latitude": 30.895975,
+    "longitude": 76.998,
+    "timestamp": "2025:12:25 13:32:49",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7994.JPG",
+    "city": "kasauli",
+    "latitude": 30.901963888888886,
+    "longitude": 76.96619444444445,
+    "timestamp": "2025:12:24 16:03:14",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7990.JPG",
+    "city": "kasauli",
+    "latitude": 30.901980555555554,
+    "longitude": 76.96617777777779,
+    "timestamp": "2025:12:24 16:02:35",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8137.JPG",
+    "city": "chandigarh",
+    "latitude": 30.699794444444446,
+    "longitude": 76.82115833333333,
+    "timestamp": "2025:12:26 15:48:42",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8094.JPG",
+    "city": "kasauli",
+    "latitude": 30.895830555555555,
+    "longitude": 76.99798611111112,
+    "timestamp": "2025:12:25 14:09:58",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8043.JPG",
+    "city": "kasauli",
+    "latitude": 30.901794444444445,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:12:49",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0153.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8042.JPG",
+    "city": "kasauli",
+    "latitude": 30.901791666666664,
+    "longitude": 76.96538611111112,
+    "timestamp": "2025:12:24 16:12:47",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8081.JPG",
+    "city": "kasauli",
+    "latitude": 30.901905555555555,
+    "longitude": 76.96623333333334,
+    "timestamp": "2025:12:25 10:18:07",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8095.JPG",
+    "city": "kasauli",
+    "latitude": 30.89583888888889,
+    "longitude": 76.99799444444444,
+    "timestamp": "2025:12:25 14:10:05",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7985.JPG",
+    "city": "kasauli",
+    "latitude": 30.90188611111111,
+    "longitude": 76.96630833333333,
+    "timestamp": "2025:12:24 15:58:33",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7991.JPG",
+    "city": "kasauli",
+    "latitude": 30.90196111111111,
+    "longitude": 76.96617777777779,
+    "timestamp": "2025:12:24 16:03:07",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7978.JPG",
+    "city": "kasauli",
+    "latitude": 30.894005555555555,
+    "longitude": 77.00087777777777,
+    "timestamp": "2025:12:24 15:12:14",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7944.JPG",
+    "city": "chandigarh",
+    "latitude": 30.733686111111112,
+    "longitude": 76.797775,
+    "timestamp": null,
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_0030.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": null,
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_7987.JPG",
+    "city": "kasauli",
+    "latitude": 30.901991666666664,
+    "longitude": 76.96617777777779,
+    "timestamp": "2025:12:24 16:01:01",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7993.JPG",
+    "city": "kasauli",
+    "latitude": 30.901963888888886,
+    "longitude": 76.96619444444445,
+    "timestamp": "2025:12:24 16:03:13",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8040.JPG",
+    "city": "kasauli",
+    "latitude": 30.901788888888888,
+    "longitude": 76.96539444444444,
+    "timestamp": "2025:12:24 16:12:43",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_2790.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2025:12:24 16:35:19",
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_2791.JPG",
+    "city": "unknown",
+    "latitude": null,
+    "longitude": null,
+    "timestamp": "2025:12:24 16:35:43",
+    "confidence": "none"
+  },
+  {
+    "filename": "IMG_8041.JPG",
+    "city": "kasauli",
+    "latitude": 30.901788888888888,
+    "longitude": 76.96539444444444,
+    "timestamp": "2025:12:24 16:12:44",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_8096.JPG",
+    "city": "kasauli",
+    "latitude": 30.895836111111112,
+    "longitude": 76.99799444444444,
+    "timestamp": "2025:12:25 14:10:07",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7992.JPG",
+    "city": "kasauli",
+    "latitude": 30.90196111111111,
+    "longitude": 76.96617777777779,
+    "timestamp": "2025:12:24 16:03:08",
+    "confidence": "high"
+  },
+  {
+    "filename": "IMG_7945.JPG",
+    "city": "chandigarh",
+    "latitude": 30.733686111111112,
+    "longitude": 76.797775,
+    "timestamp": null,
+    "confidence": "high"
+  }
+]
